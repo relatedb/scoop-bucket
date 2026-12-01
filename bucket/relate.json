@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "Relate: embedded openCypher graph database with a single-binary CLI",
     "homepage": "https://relatedb.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/relatedb/relate/releases/download/v1.4.0/relate-windows-amd64.exe",
-            "hash": "sha256:257f2c1876713ceaaf99613ebfa3f05e874af77ab64f57e7b386fdba4458d570"
+            "url": "https://github.com/relatedb/relate/releases/download/v1.5.0/relate-windows-amd64.exe",
+            "hash": "sha256:0d4780e20e8cdc4513870bd1d21b9a828ee4a481e3e9f3848c5adaf5a0f2bc8a"
         }
     },
     "bin": [
